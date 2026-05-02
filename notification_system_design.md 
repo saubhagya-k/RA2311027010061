@@ -1,0 +1,16 @@
+ Stage 2
+
+{
+  "_id": ObjectId,
+
+  "studentId": ObjectId,
+  
+  "type": "Placement | Result | Event",
+  "title": "string",
+  "message": "string",
+  "isRead": false,
+  "createdAt": ISODate,
+  "metadata": {}
+}
+
+
